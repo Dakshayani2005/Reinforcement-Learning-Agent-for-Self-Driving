@@ -1,0 +1,21 @@
+# Configuration for PPO Self-Driving Agent
+
+# PPO Algorithm Hyperparameters
+ppo_params:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+
+# Environment Parameters
+env_params:
+  num_rays: 8
+  max_steps_per_episode: 1000
+
+# Training Parameters
+training:
+  total_timesteps: 100000
+  seed: 42

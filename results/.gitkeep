@@ -1,0 +1,5 @@
+# This directory contains training results
+# Generated files:
+# - training_log.json: Training metrics over time
+# - reward_curve.png: Visualization of learning progress
+# - agent_demonstration.mp4: Video of trained agent
